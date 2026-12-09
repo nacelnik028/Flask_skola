@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    {# Výchozí titulek – podstránky si ho přepíší pomocí {% block title %} #}
+    <title>{% block title %}Moje Aplikace{% endblock %}</title>
+</head>
+<body>
+    <nav>
+        {# url_for('home') vygeneruje URL podle NÁZVU PYTHON FUNKCE def home(): -> "/" #}
+        <a href="{{ url_for('home') }}">Home</a> |
+        <a href="{{ url_for('kontakt') }}">Kontakt</a> |
+    </nav>
+<hr>
+    <main>
+        {# Sem se vloží unikátní obsah každé podstránky #}
+        {% block content %}{% endblock %}
+    </main>
+</body>
+</html>
