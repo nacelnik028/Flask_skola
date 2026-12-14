@@ -1,0 +1,29 @@
+body {
+    font-family: "Bitcount Grid Double", system-ui;
+    font-optical-sizing: auto;
+    background-color: white;
+}
+main, h1 {
+    color:orange
+}
+nav {
+    color: orange;
+    display: flex;
+    justify-content: right;
+}
+a {
+    color: orange;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+.bitcount-grid-double-<uniquifier> {
+  font-family: "Bitcount Grid Double", system-ui;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+}

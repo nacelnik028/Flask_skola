@@ -9,4 +9,12 @@ def home():
 def kontakt():
     return render_template("kontakt.html")
 
+@app.route("/login")
+def login():
+    return render_template("login.html")
+
+@app.route("/monitoring")
+def monitoring():
+    return render_template("monitoring.html")
+
 app.run(host="127.0.0.1", port=5001, debug=True)

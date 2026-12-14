@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html lang="cs">
 <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
     <meta charset="UTF-8">
     {# Výchozí titulek – podstránky si ho přepíší pomocí {% block title %} #}
     <title>{% block title %}Moje Aplikace{% endblock %}</title>
@@ -10,6 +14,8 @@
         {# url_for('home') vygeneruje URL podle NÁZVU PYTHON FUNKCE def home(): -> "/" #}
         <a href="{{ url_for('home') }}">Home</a> |
         <a href="{{ url_for('kontakt') }}">Kontakt</a> |
+        <a href="{{ url_for('login') }}">Login</a> |
+        <a href="{{ url_for('monitoring') }}">Monitoring</a>
     </nav>
 <hr>
     <main>
